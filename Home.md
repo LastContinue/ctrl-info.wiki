@@ -4,9 +4,9 @@ This is going to be the place where I am going to organize all of the informatio
 
 
 ### General Information
-The Massdrop CTRL is a 87 key "TKL" style keyboard based (loosely) on the Input Club K-Type (which Massdrop had a hand in helping to develop). Physically, it has only came in an ANSI layout, however, the key press values can be remapped.
+The Massdrop CTRL is a 87 key "TKL" style keyboard based (loosely) on the Input Club K-Type (which Massdrop had a hand in helping to develop). 
 
-Made in (mainland) China.
+Physically, it has only came in an ANSI layout, however, the key press values can be remapped.
 
 At time of first sale, it could be customized with with a dual color PBT keyset, and a choice of 4 Kaihua switches. Halo Clears, Halo Trues, Kalih Browns and Kalih Speed Silvers. All switch designs are based on Kalih's MX clones, however, the Halo switches have a "light pipe", a piece of clear plastic to direct the back light, whereas the other switches just have an open cavity for the LED to fit in. This does affect the back lighting ever so slightly. 
 
@@ -18,5 +18,6 @@ The board is also fitted with Kaihua hot swap sockets to that MX pinned switches
 
 Board firmware is QMK, so "imagination is your limit"
 
-More about the physical board when I make a "construction" section. 
+On the back of the case, there are two usb-c ports, one left, one right. 
 
+More about the physical board when I make a "construction" section. 

@@ -12,7 +12,7 @@ At time of first sale, it could be customized with with a dual color PBT keyset,
 
 The stabilizers appear to be Cherry style, but probably not genuine Cherry. 
 
-Under the switches, the board is fitted with 119 tri-color SMD LED's. 87 of these are on the keys, and the rest are for back lighting. 
+Under the switches, the board is fitted with 119 RGB SMD LED's. 87 of these are on the keys, and the rest are for back lighting. See [LED map]( https://raw.githubusercontent.com/LastContinue/ctrl-info/master/led_map.png )
 
 The board is also fitted with Kaihua Hot Swap Sockets so that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches.
 

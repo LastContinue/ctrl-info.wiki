@@ -36,5 +36,9 @@ A key (or keys) can be set to a color, **or** to a pattern. Yes, you can set pat
 "Yes" and "No"  
 You can define multiple key-by-key LED maps, however you have to assign them to a layer. Therefore, if you want to cycle through them, you'll need to setup multiple layers, then make sure you setup keys that let you cycle through layers (I will do a tutorial on this in the future...I think...). If you want something simple such as "all Purple" or "All Orange", yes, you can set those as patterns and cycle through them, but if you want "I want red escape key, then half of the board pink, the rest blue, and the underglow green" you're going to need to make a map, and then layers if you want swap between them.
 
+**"Can this do a teardrop/raindrop effect when I press the keys?"**  
+Yes. I have not tried it, but several people have 👍 DarkMio's way of doing it here  
+https://github.com/DarkMio/qmk_firmware/blob/master/keyboards/massdrop/ctrl/keymaps/default/keymap.c#L96-L103  
+
 **"_How_ can I set led-by-led colors via QMK/Sourcecode?"**
 I'm working on a tutorial for this. It's a bit long winded. 

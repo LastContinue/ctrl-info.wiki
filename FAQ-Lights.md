@@ -2,10 +2,12 @@
 FAQs (that I know the answer to right now):
 
 **"How can I change the default light pattern?"**  
-(https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/led_programs.c#L106)
-Reorder that array around. The top is the "default". You'll get errors when building if you messed it up, so it will somewhat guide you on what you did wrong. Should go without saying you can remove/add maps from that array as well. This **cannot** be done via the GUI configurator (yet)
+https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/led_programs.c#L106  
+Reorder that array around. The top is the "default".  
+You'll get errors when building if you messed it up, so it will somewhat guide you on what you did wrong. Should go without saying you can remove/add maps from that array as well.  
+This **cannot** be done via the GUI configurator (yet)
 
-**"What do variables on the light patterns mean?"**  
+**"What do the variables on the light patterns mean?"**  
 hs = horizontal start.   
 he = horizontal end.  
 rs = red start (0-255. Can do hex too apparently ??? I have not tried, but I came across it in the MD thread)  

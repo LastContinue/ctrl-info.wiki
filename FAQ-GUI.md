@@ -27,7 +27,7 @@ Yes, but now how you'd think. See my answer about this question on the [FAQ Ligh
 **"Can I change the what key lights up when I hit caplock?"**  
 Currently, no. See the [Interesting Finds](https://github.com/LastContinue/ctrl-info/wiki/Interesting-Finds) page for how to do this with source code.
 
-**"Can I toggle NKRO by default?**
+**"Can I toggle NKRO by default?**  
 (actually this isn't frequent at all, however I'm sure some body is curious)  
 Currently, no
 

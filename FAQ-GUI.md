@@ -4,7 +4,7 @@
 
 (In order of frequency. Paraphrased of course)
 
-Note: All of these questions can be done (answered?) via the QMK source. 
+Note: All of these questions can be done (answered?) via the QMK source. See [FAQ Lights](https://github.com/LastContinue/ctrl-info/wiki/FAQ-Lights) and [FAQ Can I via QMK...](https://github.com/LastContinue/ctrl-info/wiki/FAQ-Can-I-via-QMK...) pages for _some_ code
 
 **"Is there a way to re-arrange the default led patterns**  
 Currently, no

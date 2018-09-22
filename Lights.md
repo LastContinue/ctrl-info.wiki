@@ -24,7 +24,9 @@ The start and end are for effects.
 See my answer about this in the [Interesting Finds](https://github.com/LastContinue/ctrl-info/wiki/Interesting-Finds) page
 
 **How can I set default brightness?**  
-[This Line inside of config_led.h](https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config_led.h#L34) See my note about overriding that on a map-by-map basis. This **cannot** be done by the GUI
+Yes, however, This **cannot** be done by the GUI
+* Map by map (**Recommend**): [Add this to your keymap.c](https://github.com/LastContinue/qmk_firmware/blob/massdrop/keyboards/massdrop/ctrl/keymaps/lastcontinue/keymap.c#L63-L65), and set your value (here I think I picked `32`. Default is `128`. I wouldn't go any higher). 
+* For all maps (**I don't recommend this**): [This Line inside of config_led.h](https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config_led.h#L34).  Not recommended because it makes merging in upstream changes more difficult.  
 
 **"Are LED Patterns and Maps the same thing?"**  
 **No**.  

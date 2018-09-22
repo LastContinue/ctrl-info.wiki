@@ -1,4 +1,4 @@
-## Intresting finds
+## Intresting finds (Miscellaneous) 
 
 ### Things I've come across I haven't figured out where they belong yet
 

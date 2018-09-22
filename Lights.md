@@ -1,0 +1,35 @@
+## Lights
+FAQs (that I know the answer to right now):
+
+**"How can I change the default light pattern?"**  
+(https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/led_programs.c#L106)
+Reorder that array around. The top is the "default". You'll get errors when building if you messed it up, so it will somewhat guide you on what you did wrong. Should go without saying you can remove/add maps from that array as well. This **cannot** be done via the GUI configurator (yet)
+
+**"What do variables on the light patterns mean?"**  
+hs = horizontal start.   
+he = horizontal end.  
+rs = red start (0-255. Can do hex too apparently ??? I have not tried, but I came across it in the MD thread)  
+re = red end  
+gs = green start  
+gs = green end  
+bs = blue start  
+be = blue end  
+ef = effect (there's a few to chose from, but you gotta spelunk pretty far into QMK to find them. There's some folks in the MD thread that have some interesting effects via video if you want to ctrl-f around looking for them)  
+
+Each row of this allows you to specify a part of the board to apply the color to. The  `teal->salmon` in the code is a great way to see that in action. It's three sections. Teal, tealish, and Salmon.   
+
+The start and end are for effects.
+
+**"How can I set the caps lock color?"**  
+See my answer about this in the [Interesting Finds](https://github.com/LastContinue/ctrl-info/wiki/Interesting-Finds) page
+
+**How can I set default brightness?**  
+[This Line inside of config_led.h](https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config_led.h#L34) See my note about overriding that on a map-by-map basis. This **cannot** be done by the GUI
+
+**"Are LED Patterns and Maps the same thing?"**  
+**No**.  
+A key (or keys) can be set to a color, **or** to a pattern. Yes, you can set patterns to encompass the entire board, but when you're assigning colors or patterns, you're only exposing that pattern on _that_ key. It's possible to make half of your keyboard rainbow scroll, and the other half scrolling white line this way. Think of it like layers, with all of the patterns at the bottom, and then you "expose" them via a key (or not). (I will do a tutorial on this in the future...I think...)
+
+**"Can I set custom key-by-key LED maps, and then cycle through them like with the patterns"?**  
+"Yes" and "No"  
+You can define multiple key-by-key LED maps, however you have to assign them to a layer. Therefore, if you want to cycle through them, you'll need to setup multiple layers, then make sure you setup keys that let you cycle through layers (I will do a tutorial on this in the future...I think...). If you want something simple such as "all Purple" or "All Orange", yes, you can set those as patterns and cycle through them, but if you want "I want red escape key, then half of the board pink, the rest blue, and the underglow green" you're going to need to make a map, and then layers if you want swap between them.

@@ -12,6 +12,9 @@ Currently, no
 **"Is there a way to delete a configuration in the configurator?"**  
 Currently, no
 
+**"Is there a way to share a configuration from the configurator?"**  
+Currently, no
+
 **"Can I change the capslock color?"**  
 Currently, no. See the [Interesting Finds](https://github.com/LastContinue/ctrl-info/wiki/Interesting-Finds) page for how to do this with source code.
 

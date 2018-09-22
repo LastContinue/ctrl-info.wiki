@@ -4,7 +4,7 @@ List of questions I've seen asked about "Can I do this via QMK" and some example
 **"Can I change default brightness?"**
 Yes, see [FAQ Lights](https://github.com/LastContinue/ctrl-info/wiki/FAQ-Lights)
 
-**"Can I do Macros? `SEND_STRING` Doesn't seem to work and throws errors**
+**"Can I do Macros? `SEND_STRING` Doesn't seem to work and throws errors"**
 For Macros to work, the only thing I've found so far is 
 1. Turn on NKRO 
 1. instead of using `SEND_STRING` you need to use `send_string_with_delay_P`. user DarkMio's config is how I learned this. https://github.com/DarkMio/qmk_firmware/blob/master/keyboards/massdrop/ctrl/keymaps/default/keymap.c#L253 .  You'll notice you need to use functions for ANYTHING other than regular keystrokes (even capital letter)

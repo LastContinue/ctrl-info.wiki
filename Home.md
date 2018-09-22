@@ -14,7 +14,7 @@ The stabilizers appear to be Cherry style, but probably not genuine Cherry.
 
 Under the switches, the board is fitted with 119 tri-color SMD LED's. 87 of these are on the keys, and the rest are for back lighting. 
 
-The board is also fitted with Kaihua hot swap sockets to that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches.
+The board is also fitted with Kaihua Hot Swap Sockets so that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches.
 
 Board firmware is QMK, so "imagination is your limit"
 

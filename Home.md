@@ -16,8 +16,10 @@ Under the switches, the board is fitted with 119 RGB SMD LED's. 87 of these are 
 
 The board is also fitted with Kaihua Hot Swap Sockets so that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches.
 
-Board firmware is QMK, so "imagination is your limit"
+Board firmware is QMK, so "imagination is your limit", however "libraries for the ARM chip that QMK uses" trump your imagination, so some things (such as macros) are a little weird.
 
-On the back of the case, there are two usb-c ports, one left, one right. 
+On the back of the case, there are two usb-c ports, one left, one right.  
+
+However, **you cannot do USB-C to USB-C like on a new MacBook Pro** . Other laptop/hubs might work, but several people have had issues with trying to do this and been quite upset by it. Why? Trawl the [Massdrop](https://www.massdrop.com/talk/9382/how-to-configure-your-ctrl-keyboard) thread. Has something to do with voltages (sorry, I don't have this issue, as I don't have a newer MacBook Pro, so I kinda skimmed these)
 
 More about the physical board when I make a "construction" section. 

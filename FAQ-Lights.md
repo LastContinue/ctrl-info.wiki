@@ -35,3 +35,6 @@ A key (or keys) can be set to a color, **or** to a pattern. Yes, you can set pat
 **"Can I set custom key-by-key LED maps, and then cycle through them like with the patterns"?**  
 "Yes" and "No"  
 You can define multiple key-by-key LED maps, however you have to assign them to a layer. Therefore, if you want to cycle through them, you'll need to setup multiple layers, then make sure you setup keys that let you cycle through layers (I will do a tutorial on this in the future...I think...). If you want something simple such as "all Purple" or "All Orange", yes, you can set those as patterns and cycle through them, but if you want "I want red escape key, then half of the board pink, the rest blue, and the underglow green" you're going to need to make a map, and then layers if you want swap between them.
+
+**"_How_ can I set led-by-led colors via QMK/Sourcecode?"**
+I'm working on a tutorial for this. It's a bit long winded. 

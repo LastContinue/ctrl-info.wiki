@@ -27,7 +27,7 @@ See my answer about this in the [Interesting Finds](https://github.com/LastConti
 
 **How can I set default brightness?**  
 Yes, however, This **cannot** be done by the GUI
-* Map by map (**Recommend**): [Add this to your keymap.c](https://github.com/LastContinue/qmk_firmware/blob/massdrop/keyboards/massdrop/ctrl/keymaps/lastcontinue/keymap.c#L63-L65), and set your value (here I think I picked `32`. Default is `128`. I wouldn't go any higher). 
+* Map by map (**Recommend**): [Add this to your keymap.c](https://github.com/LastContinue/qmk_firmware/blob/massdrop/keyboards/massdrop/ctrl/keymaps/lastcontinue/keymap.c#L63-L65), and set your value (here I think I picked `32`. Default is `128`. Default max is `165`. This can be changed, but please read the warning in the source about voltages. 
 * For all maps (**I don't recommend this**): [This Line inside of config_led.h](https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config_led.h#L34).  Not recommended because it makes merging in upstream changes more difficult.  
 
 **"Are LED Patterns and Maps the same thing?"**  

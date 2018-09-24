@@ -10,7 +10,9 @@ For Macros to work, the only thing I've found so far is
 1. instead of using `SEND_STRING` you need to use `send_string_with_delay_P`. user DarkMio's config is how I learned this. https://github.com/DarkMio/qmk_firmware/blob/master/keyboards/massdrop/ctrl/keymaps/default/keymap.c#L253 .  You'll notice you need to use functions for ANYTHING other than regular keystrokes (even capital letters)
 
 **"Can I turn NKRO on by default?"**  
-Yes, see https://github.com/LastContinue/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config.h#L61 . Just un-comment that line. This will turn it on for _all_ keymaps (and also slightly increases your risk of merge conflicts). I haven't been able to figure out how to do it on a keymap-by-keymap basis.
+Yes, see https://github.com/LastContinue/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config.h#L61 . Just un-comment that line. This will turn it on for _all_ keymaps (and also slightly increases your risk of merge conflicts). I haven't been able to figure out how to do it on a keymap-by-keymap basis.  
+
+Also be advised **turning this on may cause your keyboard to be "not filevault compatible" when trying to login to a Mac after reboot** . If you turn this on by default, and your keyboard lights up, but is unresponsive, try toggling NKRO (default is `fn+n`) and seeing if the OS will now allow you to type in your password. If you don't use Filevault, or Mac then YMMV. 
 
 **"Can I set light-by-light led map?"**  
 Yes you can. It's worth it's own page. I will work on that.

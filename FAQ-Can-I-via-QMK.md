@@ -4,7 +4,7 @@ List of questions I've seen asked about "Can I do this via QMK" and some example
 **"Can I change default brightness?"**  
 Yes, see [FAQ Lights](https://github.com/LastContinue/ctrl-info/wiki/FAQ-Lights)
 
-**"Can I do Macros? `SEND_STRING` Doesn't seem to work and throws errors"**
+**"Can I do Macros? `SEND_STRING` Doesn't seem to work and throws errors"**  
 Placeholder: As of Sept 29th, this is fixed in QMK master. Will clear out this entry in a couple of weeks
 
 **"Can I turn NKRO on by default?"**  

@@ -14,3 +14,6 @@ Also be advised **turning this on MAY cause your keyboard to be "not filevault c
 
 **"Can I set light-by-light led map?"**  
 Yes you can. It's worth it's own page. I will work on that.
+
+**"Hitting the reset button is annoying. Can't I use a key-combination?**  
+Indeed you can! It was merged shortly after the SEND_STRING fix into QMK master! Look for `MD_BOOT` in the key maps. 

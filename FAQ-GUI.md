@@ -33,7 +33,7 @@ Currently, no
 
 **"Is there a way to do macros?**   
 (actually this isn't frequent at all, however I'm sure some body is curious)  
-Currently, no (and even doing macros via source code deviates from the QMK docs)
+Currently, no 
 
 **"How do I use this?"**
 A video would better explain it. I'll work on it.

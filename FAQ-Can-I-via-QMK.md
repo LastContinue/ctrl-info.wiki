@@ -5,7 +5,7 @@ List of questions I've seen asked about "Can I do this via QMK" and some example
 Yes, see [FAQ Lights](https://github.com/LastContinue/ctrl-info/wiki/FAQ-Lights)
 
 **"Can I do Macros?"**  
-Yes! In older versions of the firmware, `SEND_STRING` (your most basic macro command) didn't work as described in the main QMK docs. That seems to be fixed, and as such you can check out https://beta.docs.qmk.fm/features/feature_macros (I've only done a few basic things myself on this) 
+Yes! In older versions of the firmware, `SEND_STRING` (your most basic macro command) didn't work as described in the main QMK docs. That seems to be fixed, and as such you can check out https://docs.qmk.fm/#/feature_macros?id=macros or  https://beta.docs.qmk.fm/features/feature_macros (I've only done a few basic things myself on this) 
 
 **"Can I turn NKRO on by default?"**  
 Yes, see https://github.com/LastContinue/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config.h#L61 . Just un-comment that line. This will turn it on for _all_ keymaps (and also slightly increases your risk of merge conflicts). I haven't been able to figure out how to do it on a keymap-by-keymap basis.  

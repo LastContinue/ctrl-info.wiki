@@ -26,8 +26,8 @@ The start and end are for effects.
 Via this line [here](https://github.com/qmk/qmk_firmware/blob/30680c6eb396a2bb06928afd69edae9908ac84fb/tmk_core/protocol/arm_atsam/led_matrix.c#L421) . As you can see, it's set to be somewhat of an opposite of the current key color. You can tune that, or you can just set a color. I have not tried to see if this is possible at a keymap level. 
 
 **How can I set default brightness?**  
-Yes, however, This **cannot** be done by the GUI
-* Map by map (**Recommend**): [Add this to your keymap.c](https://github.com/LastContinue/qmk_firmware/blob/massdrop/keyboards/massdrop/ctrl/keymaps/lastcontinue/keymap.c#L63-L65), and set your value (here I think I picked `32`. Default is `128`. Default max is `165`. This can be changed, but please read the warning in the source about voltages. 
+You can do this via editing source code, however, this **cannot** be done by the GUI
+* Map by map (**Recommend**): [Add this to your keymap.c](https://github.com/LastContinue/qmk_firmware/blob/lc_sandbox/keyboards/massdrop/ctrl/keymaps/lastcontinue/keymap.c#L65-L68), and set your value. Here I picked `32`. Default is `128`. Default max is `165`. This can be changed, but please read the warning in the source code about voltages. 
 * For all maps (**I don't recommend this**): [This Line inside of config_led.h](https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config_led.h#L34).  Not recommended because it makes merging in upstream changes more difficult.  
 
 **"Are LED Patterns and Maps the same thing?"**  

@@ -3,6 +3,13 @@ Based on how many "I can't flash" questions there are on the official Massdrop d
 Here's what I've come up with so far.  
 **All of these remove the need to have two keyboards.**
 
+### UPDATE:
+There's a new release of the Mdloader that completely removes the need for two keyboards and renders one aspect of these scripts obsolete https://github.com/Massdrop/mdloader/releases/tag/1.0.3 
+
+However, I still feel there is value in having a drag-n-drop system, but now that there's and official release that, in my opinion, is actually production ready (and by that I mean "no weird stuff to trip up people"), I feel I have the luxury of time and I'm going to really evaluate "do I want to update these? What would the _perfect_ version of these look like" before going forward. 
+
+That being said, all of these are still completely functional and still reduce the amount of typing you need to do even with the newer 1.0.3 release.
+
 ### Mac
 * Automate gathering of files and setting permissions. Also includes an Automator shortcut that allows you to drag and drop bin files! [Drag n Drop](https://github.com/LastContinue/ctrl-info/releases/tag/v0.2)  
 **Recommended for folks who just want to load .bin files from the GUI configuator** 

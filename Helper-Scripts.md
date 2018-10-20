@@ -6,7 +6,7 @@ Here's what I've come up with so far.
 ### UPDATE:
 There's a new release of the Mdloader that completely removes the need for two keyboards and renders one aspect of these scripts obsolete https://github.com/Massdrop/mdloader/releases/tag/1.0.3 
 
-However, I still feel there is value in having a drag-n-drop system, but now that there's an official release that, in my opinion, is actually production ready (and by that I mean "no weird stuff to trip people up"), I feel I have the luxury of time and I'm going to really evaluate "do I want to update these? What would the _perfect_ version of these look like" before going forward. 
+However, I still feel there is value in having a drag-n-drop system, but now that there's an official release that, in my opinion, is actually production ready (and by that I mean "no weird stuff to trip people up"), I feel I have the luxury of time and I'm going to really evaluate "Do I want to update these? What would the _perfect_ version of these look like?" before going forward. 
 
 That being said, all of these are still completely functional and still reduce the amount of typing you need to do even with the newer 1.0.3 release.
 

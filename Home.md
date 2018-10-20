@@ -18,7 +18,7 @@ Under the switches, the board is fitted with 119 RGB SMD LED's. 87 of these are 
 
 The board is also fitted with Kaihua Hot Swap Sockets so that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches. 
 
-If you care about back lighting, and if you are going to swap key switches, make sure you either get switches with completely clear housings (such as Zeals, or Ice Otemus) or get the SMD version of the switch (Gateron, Cherry). Most Kaihua switches (Kalih, Novelkeys, Hako, Halo) are setup back lighting already. 
+If you care about back lighting, and if you are going to swap key switches, make sure you either get switches with completely clear housings (such as Zeals, or Ice Otemus) or get the SMD version of the switch (Gateron, Cherry). Most Kaihua switches (Kalih, Novelkeys, Hako, Halo) are setup for back lighting already. 
 
 As mentioned before, the board firmware is QMK, so "you can probably do that ®" (I used to say "your imagination is the limit" but the I realized there's a bunch of caveats to this 😆. However, don't get intimidated! You can do this!) 
 

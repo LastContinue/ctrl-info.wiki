@@ -23,7 +23,7 @@ Each row of this allows you to specify a part of the board to apply the color to
 The start and end are for effects.
 
 **"How can I set the caps lock color?"**  
-See my answer about this in the [Interesting Finds](https://github.com/LastContinue/ctrl-info/wiki/Interesting-Finds) page
+Via this line [here](https://github.com/qmk/qmk_firmware/blob/30680c6eb396a2bb06928afd69edae9908ac84fb/tmk_core/protocol/arm_atsam/led_matrix.c#L421) . As you can see, it's set to be somewhat of an opposite of the current key color. You can tune that, or you can just set a color. I have not tried to see if this is possible at a keymap level. 
 
 **How can I set default brightness?**  
 Yes, however, This **cannot** be done by the GUI

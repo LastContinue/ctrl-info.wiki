@@ -16,9 +16,11 @@ The stabilizers appear to be Cherry style, but probably not genuine Cherry.
 
 Under the switches, the board is fitted with 119 RGB SMD LED's. 87 of these are on the keys, and the rest are for back lighting. See [LED map]( https://raw.githubusercontent.com/LastContinue/ctrl-info/master/led_map.png )
 
-The board is also fitted with Kaihua Hot Swap Sockets so that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches.
+The board is also fitted with Kaihua Hot Swap Sockets so that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches. 
 
-As mentioned before, the board firmware is QMK, so "your imagination is the limit" (as long you have a really good grasp of QMK due to prior knowledge, and knowledge of how to code for device drivers. If not, then the motto should be "you can probably do that" 😉 ) 
+If you care about back lighting, and if you are going to swap key switches, make sure you either get switches with completely clear housings (such as Zeals, or Ice Otemus) or get the SMD version of the switch (Gateron, Cherry). Most Kaihua switches (Kalih, Novelkeys, Hako, Halo) are setup back lighting already. 
+
+As mentioned before, the board firmware is QMK, so "you can probably do that ®" (I used to say "your imagination is the limit" but the I realized there's a bunch of caveats to this 😆. However, don't get intimidated! You can do this!) 
 
 On the rear of the case, there are two usb-c ports, one left, one right.  
 

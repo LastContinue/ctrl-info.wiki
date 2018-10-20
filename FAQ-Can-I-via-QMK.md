@@ -10,7 +10,7 @@ Yes! In older versions of the firmware, `SEND_STRING` (your most basic macro com
 **"Can I turn NKRO on by default?"**  
 Yes, see https://github.com/LastContinue/qmk_firmware/blob/master/keyboards/massdrop/ctrl/config.h#L61 . Just un-comment that line. This will turn it on for _all_ keymaps (and also slightly increases your risk of merge conflicts). I haven't been able to figure out how to do it on a keymap-by-keymap basis.  
 
-Also be advised **turning this on MAY cause your keyboard to be "not filevault compatible" when trying to login to a Mac after reboot** . If you turn this on by default, and your keyboard lights up, but is unresponsive, try toggling NKRO (default is `fn+n`) and seeing if the OS will now allow you to type in your password. If you don't use Filevault, or Mac then YMMV. I've only seen this on my machine (late 2014 iMac) so I'm not sure the breath or depth of this issue. May take my keyboard to a programmers meetup to find some guinea pigs. 
+Also be advised **turning this on MAY cause your keyboard to be "not filevault compatible" when trying to login to a Mac after reboot** . If you turn this on by default, and your keyboard lights up, but is unresponsive, try toggling NKRO (default is `fn+n`) and seeing if the OS will now allow you to type in your password. If you don't use Filevault, or Mac then YMMV. 
 
 **"Can I set light-by-light led map?"**  
 Yes you can. It's worth it's own page. I will work on that. You're going to need math. 

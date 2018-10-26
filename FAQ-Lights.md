@@ -40,7 +40,7 @@ You can define multiple key-by-key LED maps, however you have to assign them to 
 
 **"Can this do a teardrop/raindrop effect when I press the keys?"**  
 Yes. I have not tried it, but several people have 👍 DarkMio's way of doing it here  
-https://github.com/DarkMio/qmk_firmware/blob/master/keyboards/massdrop/ctrl/keymaps/default/keymap.c#L96-L103  
+https://github.com/DarkMio/qmk_firmware/blob/6dc2678e43d5c3032c40ef14dbd8d0de72155495/keyboards/massdrop/ctrl/keymaps/darkmio/keymap.c#L113-L123 
 
 **"_How_ can I set led-by-led colors via QMK/Sourcecode?"**
 I'm working on a tutorial for this. It's a bit long winded. 

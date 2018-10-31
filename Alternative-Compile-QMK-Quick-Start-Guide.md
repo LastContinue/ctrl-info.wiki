@@ -12,7 +12,7 @@ None of these are hard to install, but way overkill if all you want to do is cha
 
 ### TD;DR:
 * Download qmk in .zip form
-* Download and install Docker
+* Download and install Docker for either [Mac](https://download.docker.com/mac/stable/Docker.dmg) or [Windows](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 * Do changes in QMK
 * Compile with `docker run -e keymap=<whatever your map> -e keyboard=massdrop/ctrl --rm -v $PWD/<wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware`
 * Load onto board (this deserves it's own documentation)

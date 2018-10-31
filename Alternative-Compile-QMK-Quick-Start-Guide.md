@@ -1,0 +1,29 @@
+So you have decided you're going to need to compile QMK. Congratulations. 🎉
+
+If you follow the steps [here](https://www.massdrop.com/talk/9382/how-to-configure-your-ctrl-keyboard) you can get started. However it assumes that you have 
+* Git installed
+* Homebrew Installed if you're on a Mac 
+* or MSYS2 if you're on Windows
+* probably something else I can't think of at the moment
+
+None of these are hard to install, but way overkill if all you want to do is change your keyboard layout. If you get into this and really enjoy playing around, then you can always do it "the right way" later.
+
+## If you want a "bare minimum" software install do this instead:
+
+### TD;DR:
+* Download qmk in .zip form
+* Download and install Docker
+* Do changes in QMK
+* Compile with `docker run -e keymap=<whatever your map> -e keyboard=massdrop/ctrl --rm -v $PWD/<wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware`
+* Load onto board (this deserves it's own documentation)
+
+### Detailed Explaination
+1. Download the QMK source you need [https://github.com/Massdrop/qmk_firmware/archive/master.zip ](https://github.com/Massdrop/qmk_firmware/archive/master.zip )  Unzip that to you Desktop/somewhere you can get to it easily.
+1. You'll need Docker. If you're not familiar, Docker is an easy way to run (mostly) disposable virtual machines. it's great for notoriously hard to install stuff like Ruby, Python, or in our case, a POSIX C development environment. Docker is a breeze to install (now a days) as you can just click a few times and get setup. You will need a bit of hard drive space, but in terms of simplicity, it can't be beat.  https://www.docker.com/get-started download and install that. It might take a bit of time, but eventually it should start. I can't remember if it asks you any questions during the install, but for the most part the default settings are fine. Eventually you'll see a whale icon in your task bar and that means you're ready to go (you might have to restart even? It's been along time, I can't remember all of the details, sorry)
+1. Once Docker is running, and you have QMK source, you're 90% there. The rest of this is wordy but relatively quick and pretty darn easy. Lets do a quick check. Open either your terminal (Mac, by typing cmd+space and typing "terminal") or Powershell (windows key and start typing "Powershell"). Run this command `docker ps`. It should return a blank line that says something like `CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES` If it doesn't return that, then you've gone off somewhere. Better Google `Docker _the name of my os_`.
+1. Open the file you want to edit inside of your QMK directory. For keymapping/colors it will probably be something like `/qmk/keyboards/massdrop/ctrl/keymaps/<whatever layout you want to mess with or make your own by copying an existing one>`. Make your changes and save.
+1. Now back to Powershell/Terminal. Navigate to the same directory that you unziped QMK into. It will be something like `cd ~/Desktop` if you put it on the desktop.
+1. `docker run -e keymap=<whatever your map> -e keyboard=massdrop/ctrl --rm -v $PWD/<wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware` The first time you do this, it's gonna scroll with a lot of text, but eventually it will build (unless you made a syntax error, but it should be pretty verbose about what happened)
+1. Now by default, QMK builds it's targets to `qmk/massdrop_ctrl_<whatever_map_you_used>.bin`. You can use that file to load onto the board
+
+

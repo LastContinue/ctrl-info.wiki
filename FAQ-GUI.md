@@ -6,10 +6,10 @@
 
 Note: All of these questions can be done (answered?) via the QMK source. See [FAQ Lights](https://github.com/LastContinue/ctrl-info/wiki/FAQ-Lights) and [FAQ Can I via QMK...](https://github.com/LastContinue/ctrl-info/wiki/FAQ-Can-I-via-QMK...) pages for _some_ code
 
-**"Is there a way to re-arrange the default led patterns**  
+**"Is there a way to re-arrange the default led patterns"**  
 Currently, no
 
-**"Is there a way to add or remove a led pattern**  
+**"Is there a way to add or remove a led pattern"**  
 Currently, no
 
 **"Is there a way to delete a configuration in the configurator?"**  
@@ -27,11 +27,11 @@ Yes, but now how you'd think. See my answer about this question on the [FAQ Ligh
 **"Can I change the what key lights up when I hit caplock?"**  
 Currently, no. See the [Interesting Finds](https://github.com/LastContinue/ctrl-info/wiki/Interesting-Finds) page for how to do this with source code.
 
-**"Can I toggle NKRO by default?**  
+**"Can I toggle NKRO by default?"**  
 (actually this isn't frequent at all, however I'm sure some body is curious)  
 Currently, no
 
-**"Is there a way to do macros?**   
+**"Is there a way to do macros?"**   
 (actually this isn't frequent at all, however I'm sure some body is curious)  
 Currently, no 
 

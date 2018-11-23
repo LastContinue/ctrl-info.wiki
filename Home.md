@@ -14,7 +14,7 @@ Subsequent drops seem to have limited the switches you can include at checkout.
 
 The stabilizers appear to be Cherry style, but probably not genuine Cherry. 
 
-Under the switches, the board is fitted with 119 RGB SMD LED's. 87 of these are on the keys, and the rest are for back lighting. See [LED map]( https://raw.githubusercontent.com/LastContinue/ctrl-info/master/led_map.png )
+Under the switches, the board is fitted with 119 RGB SMD LED's. 87 of these are on the keys, and the rest are for back lighting. See [LED map]( https://raw.githubusercontent.com/LastContinue/ctrl-info/master/led_map.png ). The LEDs _seem_ to be `3528/6028` form factor LEDs (I personally haven't tried to replace any LED's on this board, however, after extensive searching online has shown "these are probably it"). The pins appear big enough that they be replaced using just a soldering iron with a fine tip in case you don't have a hot-air station.  
 
 The board is also fitted with Kaihua Hot Swap Sockets so that MX pinned switches can be hot-swapped. So far it seems to fit most MX clones and Kalih box switches. 
 

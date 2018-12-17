@@ -27,7 +27,3 @@ On the rear of the case, there are two usb-c ports, one left, one right.
 However, **you cannot do USB-C to USB-C like on a new MacBook Pro** . Other laptop/hubs might work, but several people have had issues with trying to do this and been quite upset by it. Why? Trawl the [Massdrop](https://www.massdrop.com/talk/9382/how-to-configure-your-ctrl-keyboard) thread. Has something to do with voltages (sorry, I don't have this issue, as I don't have a newer MacBook Pro, so I kinda skimmed these)
 
 More about the physical board when I make a "construction" section. 
-
-## I'm not sure where to put this, but I'll put it here for the time being:
-QMK TOOLBOX DOES NOT WORK WITH THIS BOARD (YET)  
-You're going to need to https://github.com/Massdrop/mdloader

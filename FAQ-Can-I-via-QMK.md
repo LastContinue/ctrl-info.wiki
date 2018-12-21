@@ -16,4 +16,4 @@ Also be advised **turning this on MAY cause your keyboard to be "not filevault c
 Yes you can. It's worth it's own page. I will work on that. You're going to need math. 
 
 **"Hitting the reset button is annoying. Can't I use a key-combination?**  
-Indeed you can! It was merged shortly after the SEND_STRING fix into QMK master! Look for `MD_BOOT` in the key maps. 
+Indeed you can! It was merged shortly after the SEND_STRING fix into QMK master! Look for `MD_BOOT` in the key maps. By default I believe it's `fn + b` and _then release_ for it to reset

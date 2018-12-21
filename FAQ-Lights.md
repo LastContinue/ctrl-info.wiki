@@ -44,7 +44,7 @@ https://github.com/DarkMio/qmk_firmware/blob/6dc2678e43d5c3032c40ef14dbd8d0de721
 
 I have however tried the code from @valen214's [repo](https://github.com/valen214/Massdrop-Ctrl-Keyboard-Ripple-LED) and I can say "it works". The demo video will show you the disco-inferno you're about to unleash on your board.
 
-@valen214 uploaded way more than you actually need to get it working (including a bunch of .bin files, which I'm always a little hesitant to use not knowing the exact origin, but you let your own conscious be your guide), personally I just started with MD's QMK fork and then copied one of his keymap.c's to my QMK folder.
+@valen214 uploaded way more than you actually need to get it working (including a bunch of .bin files, which I'm always a little hesitant to use not knowing the exact origin, but you let your own conscious be your guide), personally I just started with MD's QMK fork and then copied one of his keymap.c's to my QMK folder. I definitely don't understand it (for now) but hey, learning's fun 👍 
 
 **"_How_ can I set led-by-led colors via QMK/Sourcecode?"**
 I'm working on a tutorial for this. It's a bit long winded. For the time being, see a copy-paste I did from when I explained it on the MD CTRL thread. https://github.com/LastContinue/ctrl-info/wiki/Light-Math---%23WIP

@@ -1,14 +1,8 @@
+## Flashing
 Based on how many "I can't flash" questions there are on the official Massdrop discussion, I decided that there needed to be some help for making flashing/gathering of scripts easier.
 
 Here's what I've come up with so far.  
-**All of these remove the need to have two keyboards.**
-
-### UPDATE:
-There's a new release of the Mdloader that completely removes the need for two keyboards and renders one aspect of these scripts obsolete https://github.com/Massdrop/mdloader/releases/tag/1.0.3 
-
-However, I still feel there is value in having a drag-n-drop system, but now that there's an official release that, in my opinion, is actually production ready (and by that I mean "no weird stuff to trip people up"), I feel I have the luxury of time and I'm going to really evaluate "Do I want to update these? What would the _perfect_ version of these look like?" before going forward. 
-
-That being said, all of these are still completely functional and still reduce the amount of typing you need to do even with the newer 1.0.3 release.
+**All of these remove the need to have two keyboards, because the all target mdloader 1.0.3**
 
 ### Mac
 * Automate gathering of files and setting permissions. Also includes an Automator shortcut that allows you to drag and drop bin files! [Drag n Drop](https://github.com/LastContinue/ctrl-info/releases/tag/v0.2)  
@@ -21,3 +15,10 @@ That being said, all of these are still completely functional and still reduce t
 * Automate loading bin onto board (via Powershell) [pwr-ldr.ps1](https://gist.github.com/LastContinue/5f8fb23b41b1611e49d4aced8a44101e)
 * Sorry no idea how to compile on Windows and then load via PowerShell...yet 😅 
 
+## Light Math
+Doing key-by-key color config in QMK is confusing at first. I originally did a spreadsheet to help, but later I made a python script that I use because I ultimately found it easier.
+https://github.com/LastContinue/ctrl-info/blob/master/scripts/leds.py
+
+The arrays are the LED numbers, which can be found https://github.com/LastContinue/ctrl-info/blob/master/led_map.png or https://github.com/LastContinue/ctrl-info/blob/master/alt_led_map.png depending on which board you have. 
+
+(If you don't know what I mean by "Light Math" that's one of my many documentation projects)

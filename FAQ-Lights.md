@@ -47,4 +47,4 @@ I have however tried the code from @valen214's [repo](https://github.com/valen21
 @valen214 uploaded way more than you actually need to get it working (including a bunch of .bin files, which I'm always a little hesitant to use not knowing the exact origin, but you let your own conscious be your guide), personally I just started with MD's QMK fork and then copied one of his keymap.c's to my QMK folder.
 
 **"_How_ can I set led-by-led colors via QMK/Sourcecode?"**
-I'm working on a tutorial for this. It's a bit long winded. 
+I'm working on a tutorial for this. It's a bit long winded. For the time being, see a copy-paste I did from when I explained it on the MD CTRL thread. https://github.com/LastContinue/ctrl-info/wiki/Light-Math---%23WIP

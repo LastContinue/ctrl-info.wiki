@@ -11,7 +11,7 @@ None of these are hard to install, but way overkill if all you want to do is cha
 ## If you want a "bare minimum" software install do this instead:
 
 ### TD;DR:
-* Download qmk in .zip form
+* Download qmk in .zip form (if you want to do key-by-key LED mapping, I'm pretty sure you still have to use [MD's fork](https://github.com/Massdrop/qmk_firmware), but if you can get it to work with root QMK, let me know and I'll update stuff)
 * Download and install Docker for either [Mac](https://download.docker.com/mac/stable/Docker.dmg) or [Windows](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 * Do changes in QMK
 * Compile with `docker run -e keymap=<whatever your map> -e keyboard=massdrop/ctrl --rm -v $PWD/<wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware`

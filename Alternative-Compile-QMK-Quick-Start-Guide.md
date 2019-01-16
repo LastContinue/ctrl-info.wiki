@@ -1,6 +1,8 @@
 So you have decided you're going to need to compile QMK. Congratulations. 🎉
 
-If you follow the steps [here](https://www.massdrop.com/talk/9382/how-to-configure-your-ctrl-keyboard) you can get started. However it assumes that you have 
+If you follow the steps [Massdrop](https://www.massdrop.com/talk/9382/how-to-configure-your-ctrl-keyboard) you can get started. One of those links will eventually point you towards [QMK's Newb's Guide](https://docs.qmk.fm/#/newbs_getting_started).
+
+It's not difficult to follow along (although **ignore everything about QMK Toolbox** it does not support this board), however it assumes that you have 
 * Git installed
 * Homebrew Installed if you're on a Mac 
 * or MSYS2 if you're on Windows

@@ -13,7 +13,15 @@ So you want to be able to do key-by-key light settings like in the GUI configura
 Get https://github.com/LastContinue/qmk_firmware/tree/lc_key-by-key (either pull down from Git or download). This is my own version of an older MD fork that had key-by-key lighting, however, that branch is now so behind QMK that I was getting compiler errors when using a newer version of the compiler tool-chain in MacOS so I just built my own and made it so that the files for doing key-by-key live at a keymap level.
 
 #### Inspect sample keymap code
-Inside of that code you just pulled or downloaded, under `qmk_firmware/keyboards/massdrop/ctrl/keymaps` you'll see a dir called `lastcontinue`. This is the config I use on a daily basis and you can use this for inspiration. At the bottom of the page you'll see an array called `led_instructions`. This is where the "magic" happens.
+Inside of that code you just pulled or downloaded, under `qmk_firmware/keyboards/massdrop/ctrl/keymaps` you'll see a dir called `lastcontinue`. This is the config I use on a daily basis and you can use this for inspiration. Of course I have lots of stuff I like and you probably _don't_ so the bare minimum you need to get this to work in a map of your own is having
+
+```
+#include "lc_led_matrix.h"
+#include "lc_led_matrix.c" 
+led_instruction_t led_instructions[] = { ... whatever you want };
+```
+
+At the bottom of the page you'll see an array called `led_instructions`. This is where the "magic" happens.
 
 Notice that in each one of those `.flags ` there are some numbers like `id0, id1`, etc.  
 > What are those?  

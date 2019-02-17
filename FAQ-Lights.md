@@ -39,12 +39,10 @@ A key (or keys) can be set to a color, **or** to a pattern. Yes, you can set pat
 You can define multiple key-by-key LED maps, however you have to assign them to a layer. Therefore, if you want to cycle through them, you'll need to setup multiple layers, then make sure you setup keys that let you cycle through layers (I will do a tutorial on this in the future...I think...). If you want something simple such as "all Purple" or "All Orange", yes, you can set those as patterns and cycle through them, but if you want "I want red escape key, then half of the board pink, the rest blue, and the underglow green" you're going to need to make a map, and then layers if you want swap between them.
 
 **"Can this do a teardrop/raindrop effect when I press the keys?"**  
-Yes. I have not tried it, but several people have 👍 DarkMio's way of doing it here  
+Yes. The "official" way to do this is to build the `valen` keymap when compiling from source. It's an experience to behold, and had many different settings to fine tune settings.
+
+I have not tried it, but several people have 👍 DarkMio's way of doing it here  
 https://github.com/DarkMio/qmk_firmware/blob/6dc2678e43d5c3032c40ef14dbd8d0de72155495/keyboards/massdrop/ctrl/keymaps/darkmio/keymap.c#L113-L123 
-
-I have however tried the code from @valen214's [repo](https://github.com/valen214/Massdrop-Ctrl-Keyboard-Ripple-LED) and I can say "it works". The demo video will show you the disco-inferno you're about to unleash on your board.
-
-@valen214 uploaded way more than you actually need to get it working (including a bunch of .bin files, which I'm always a little hesitant to use not knowing the exact origin, but you let your own conscious be your guide), personally I just started with MD's QMK fork and then copied one of his keymap.c's to my QMK folder. I definitely don't understand it (for now) but hey, learning's fun 👍 
 
 **"_How_ can I set led-by-led colors via QMK/Sourcecode?"**
 I'm working on a tutorial for this. It's a bit long winded. For the time being, see a copy-paste I did from when I explained it on the MD CTRL thread. https://github.com/LastContinue/ctrl-info/wiki/Light-Math---%23WIP

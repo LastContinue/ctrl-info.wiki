@@ -51,7 +51,7 @@ https://raw.githubusercontent.com/LastContinue/ctrl-info/master/scripts/leds.py
 or  
 https://raw.githubusercontent.com/LastContinue/ctrl-info/master/scripts/leds_python3.py
 
-and follow the examples adding less or more arrays to the dict based on what you want to do with the board. The numbers in those arrays correspond directly with numbers on the map. 
+and follow the examples adding less or more arrays to the dict based on what you want to do with the board. The numbers in those arrays correspond directly with numbers on the map. You don't actually _need_ to know python to get these to work as it's mostly just copy-paste where you want the numbers. 
 
 **Example**  
 Let's say we want all the top keys to be one color, and the backlight to be another. We could do something like

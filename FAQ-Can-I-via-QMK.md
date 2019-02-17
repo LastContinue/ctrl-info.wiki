@@ -13,7 +13,7 @@ Yes, see https://github.com/LastContinue/qmk_firmware/blob/master/keyboards/mass
 Also be advised **turning this on MAY cause your keyboard to be "not filevault compatible" when trying to login to a Mac after reboot** . If you turn this on by default, and your keyboard lights up, but is unresponsive, try toggling NKRO (default is `fn+n`) and seeing if the OS will now allow you to type in your password. If you don't use Filevault, or Mac then YMMV. 
 
 **"Can I set light-by-light led map?"**  
-Yes you can. It's worth it's own page. I will work on that. You're going to need math. 
+Yes you can. https://github.com/LastContinue/ctrl-info/wiki/Light-Math
 
 **"Hitting the reset button is annoying. Can't I use a key-combination?**  
-Indeed you can! It was merged shortly after the SEND_STRING fix into QMK master! Look for `MD_BOOT` in the key maps. By default I believe it's `fn + b` and _then release_ for it to reset
+Indeed you can! By default I believe it's `fn + b` for a few seconds, and _then release_ for it to reset

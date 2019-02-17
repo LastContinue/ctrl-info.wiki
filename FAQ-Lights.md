@@ -44,5 +44,5 @@ Yes. The "official" way to do this is to build the `valen` keymap when compiling
 I have not tried it, but several people have 👍 DarkMio's way of doing it here  
 https://github.com/DarkMio/qmk_firmware/blob/6dc2678e43d5c3032c40ef14dbd8d0de72155495/keyboards/massdrop/ctrl/keymaps/darkmio/keymap.c#L113-L123 
 
-**"_How_ can I set led-by-led colors via QMK/Sourcecode?"**
-I'm working on a tutorial for this. It's a bit long winded. For the time being, see a copy-paste I did from when I explained it on the MD CTRL thread. https://github.com/LastContinue/ctrl-info/wiki/Light-Math---%23WIP
+**"_How_ can I set led-by-led colors via QMK/Sourcecode?"**  
+Checkout https://github.com/LastContinue/ctrl-info/wiki/Light-Math for some details.

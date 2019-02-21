@@ -17,8 +17,9 @@ Here's what I've come up with so far.
 
 ## Light Math
 Doing key-by-key color config in QMK is confusing at first. I originally did a spreadsheet to help, but later I made a python script that I use because I ultimately found it easier.
-https://github.com/LastContinue/ctrl-info/blob/master/scripts/leds.py
+https://github.com/LastContinue/ctrl-info/blob/master/scripts/leds.py or  
+if you're running Python3: https://github.com/LastContinue/ctrl-info/blob/master/scripts/leds_python3.py 
 
 The arrays are the LED numbers, which can be found https://github.com/LastContinue/ctrl-info/blob/master/led_map.png or https://github.com/LastContinue/ctrl-info/blob/master/alt_led_map.png depending on which board you have. 
 
-(If you don't know what I mean by "Light Math" that's one of my many documentation projects)
+See https://github.com/LastContinue/ctrl-info/wiki/Light-Math for a full write-up

@@ -35,16 +35,16 @@ You can do this via editing source code, however, this **cannot** be done by the
 A key (or keys) can be set to a color, **or** to a pattern. Yes, you can set patterns to encompass the entire board, but when you're assigning colors or patterns, you're only exposing that pattern on _that_ key. It's possible to make half of your keyboard rainbow scroll, and the other half scrolling white line this way. Think of it like layers, with all of the patterns at the bottom, and then you "expose" them via a key (or not). (I will do a tutorial on this in the future...I think...)
 
 **"Can I set custom key-by-key LED maps, and then cycle through them like with the patterns"?**  
-Yes:
+Yes: Two ways I can think of right now (probably more)
 
-"Sorta" way (you can do this with the GUI configurator):  
+__Sorta way__ (you can do this with the GUI configurator):  
 You can define multiple key-by-key LED maps, however you have to assign them to a layer. Therefore, if you want to cycle through them, you'll need to setup multiple layers, then make sure you setup keys that let you cycle through layers (I will do a tutorial on this in the future...I think...). If you want something simple such as "all Purple" or "All Orange", yes, you can set those as patterns and cycle through them, but if you want "I want red escape key, then half of the board pink, the rest blue, and the underglow green" you're going to need to make a map, and then layers if you want swap between them.
 
-"Use a custom fork" way (you'll need to compile this):
-https://github.com/LastContinue/qmk_firmware/tree/lc_key-by-key
+__Use a custom fork__ way (you'll need to compile this):  
+https://github.com/LastContinue/qmk_firmware/tree/lc_key-by-key  
 Check that out/download that and build the `lastcontinue` keymap. 
 Your first layout is a key-by-key layout.  
-Hit `fn+f11` to change to a key-by-key layout that enables patterns. You can now use `fn+d` and `fn+a` to cycle through  patterns. 
+Hit `fn+f11` to change to a key-by-key layout that enables patterns. You can now use `fn+d` and `fn+a` to cycle through  patterns.  
 Hit `fn+f11` again to see a demo layout of some neat stuff you can do with key-by-key instructions.
 The code is decently well documented and all lives inside of the `lastcontinue` keymap directory. It should be pretty clear how you can use this to define your own color maps and make it so you can swap between them.
 

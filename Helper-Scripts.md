@@ -2,7 +2,7 @@
 Based on how many "I can't flash" questions there are on the official Massdrop discussion, I decided that there needed to be some help for making flashing/gathering of scripts easier.
 
 Here's what I've come up with so far.  
-**All of these remove the need to have two keyboards, because the all target mdloader 1.0.3**
+**All of these remove the need to have two keyboards, because they all target mdloader 1.0.3**
 
 ### Mac
 * Automate gathering of files and setting permissions. Also includes an Automator shortcut that allows you to drag and drop bin files! [Drag n Drop](https://github.com/LastContinue/ctrl-info/releases/tag/v0.3.1)  

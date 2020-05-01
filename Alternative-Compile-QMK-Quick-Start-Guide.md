@@ -12,8 +12,8 @@ None of these are hard to install, but way overkill if all you want to do is cha
 
 ## If you want a "bare minimum" software install do this instead:
 
-### TD;DR:
-* Download qmk in .zip form (if you want to do key-by-key LED mapping, use [My Fork](https://github.com/LastContinue/qmk_firmware/archive/lc_key-by-key.zip) until MD gets their stuff merged. The map with a great key-by-key example is `lastcontinue`)
+### TL;DR:
+* Download qmk in .zip form (if you want to do key-by-key LED mapping, use [My Fork](https://github.com/LastContinue/qmk_firmware/archive/lc_key-by-key.zip). The map with a great key-by-key example is `lastcontinue` 😉.
 * Download and install Docker for either [Mac](https://download.docker.com/mac/stable/Docker.dmg) or [Windows](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 * Do changes in QMK
 * Compile with `docker run -e keymap=<whatever you called your keymap> -e keyboard=massdrop/ctrl --rm -v <wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware` *** See note at very bottom for an alternative image

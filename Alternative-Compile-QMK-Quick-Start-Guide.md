@@ -2,22 +2,23 @@ So you have decided you're going to need to compile QMK. Congratulations. 🎉
 
 If you follow the steps on [Massdrop's Official Docs](https://www.massdrop.com/talk/9382/how-to-configure-your-ctrl-keyboard) you can get started. One of those links will eventually point you towards [QMK's Newb's Guide](https://docs.qmk.fm/#/newbs_getting_started) which is really what this page is about.
 
-It's not difficult to follow along (although **ignore everything about QMK Toolbox** it does not support this board), however it assumes that you have 
+It's not difficult to follow along, however it assumes that you have 
 * Git installed
-* Homebrew Installed if you're on a Mac 
-* or MSYS2 if you're on Windows
+* Homebrew Installed (if you're on a Mac) 
+* MSYS2 or WSL installed and setup (if you're on Windows)
+* Python
 * probably something else I can't think of at the moment
 
-None of these are hard to install, but way overkill if all you want to do is change your keyboard layout. If you get into this and really enjoy playing around, then you can always do it "the right way" later.
+None of these are hard to install, but way overkill if all you want to do is change your keyboard layout in a way you can't do via the GUI. If you get into this and really enjoy playing around, then you can always do it "the right way" later.
 
 ## If you want a "bare minimum" software install do this instead:
 
 ### TL;DR:
-* Download qmk in .zip form (if you want to do key-by-key LED mapping, use [My Fork](https://github.com/LastContinue/qmk_firmware/archive/lc_key-by-key.zip). The map with a great key-by-key example is `lastcontinue` 😉.
+* Download qmk in [.zip form](https://github.com/qmk/qmk_firmware/archive/master.zip) 
 * Download and install Docker for either [Mac](https://download.docker.com/mac/stable/Docker.dmg) or [Windows](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 * Do changes in QMK
-* Compile with `docker run -e keymap=<whatever you called your keymap> -e keyboard=massdrop/ctrl --rm -v <wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware` *** See note at very bottom for an alternative image
-* Load onto board (this deserves its own documentation)
+* Compile with `docker run -e keymap=<whatever you called your keymap> -e keyboard=massdrop/ctrl --rm -v <wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware` (See [note](#footnotes) for an alternative image)
+* Load onto board (I'd use [QMK Toolbox](https://qmk.fm/toolbox/) the first few times I did this before branching off into more automated stuff like [these scripts<sup>Mac</sup>](https://github.com/LastContinue/ctrl-info/tree/master/scripts/bash) or [this script<sup>Win</sup>](https://github.com/LastContinue/ctrl-info/blob/master/scripts/powershell/pwr-ldr.ps1))
 
 ### Detailed Explaination
 1. Download the QMK source. [https://github.com/Massdrop/qmk_firmware/archive/master.zip ](https://github.com/Massdrop/qmk_firmware/archive/master.zip ) . Unzip that to you Desktop/somewhere you can get to it easily (Desktop is great)
@@ -28,7 +29,7 @@ None of these are hard to install, but way overkill if all you want to do is cha
 1. `docker run -e keymap=<whatever keymap> -e keyboard=massdrop/ctrl --rm -v <wherever you unzipped qmk>:/qmk:rw edasque/qmk_firmware` The first time you do this, it's gonna scroll with a lot of text, but eventually it will build (unless you made a syntax error, but it should be pretty verbose about what happened)
 1. Now by default, QMK builds its targets to `<wherever you put qmk>/massdrop_ctrl_<whatever_map_you_used>.bin`. You can use that file to load onto the board  
 
-* ### UPDATE
+### <a name="footnotes">Notes</a>
 There's a slightly faster Docker container I found. You can run it like  
 ` docker run -e KEYMAP=<keymap name> -e KEYBOARD=massdrop/ctrl --rm -v <whever you put qmk>:/qmk_firmware:rw qmkfm/qmk_firmware`  
-However it is picky about the case of KEYMAP and KEYBOARD
+However it is picky about the casing of the KEYMAP and KEYBOARD flags

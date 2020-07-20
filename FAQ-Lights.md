@@ -1,8 +1,12 @@
+All of the "Light Math" here is based on [my "ancient" QMK fork](https://github.com/LastContinue/qmk_firmware). Current QMK uses something completely different that I haven't set aside the time to try to figure out (mostly because my old stuff still works). If you want contribute to QMK, then you'll need to figure something else out, but if you're okay with old code, then the below will still work for you 😄
+
+***
+
 ## Lights
 FAQs (that I know the answer to right now):
 
 **"How can I change the default light pattern?"**  
-https://github.com/qmk/qmk_firmware/blob/master/keyboards/massdrop/ctrl/led_programs.c#L106  
+https://github.com/lastcontinue/qmk_firmware/blob/master/keyboards/massdrop/ctrl/led_programs.c#L106  
 Reorder that array around. The top is the "default".  
 You'll get errors when building if you messed it up, so it will somewhat guide you on what you did wrong. Should go without saying you can remove/add maps from that array as well.  
 This **cannot** be done via the GUI configurator (yet)

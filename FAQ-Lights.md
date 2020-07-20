@@ -1,5 +1,6 @@
-All of the "Light Math" here is based on [my "ancient" QMK fork](https://github.com/LastContinue/qmk_firmware). Current QMK uses something completely different that I haven't set aside the time to try to figure out (mostly because my old stuff still works). If you want contribute to QMK, then you'll need to figure something else out, but if you're okay with old code, then the below will still work for you 😄
+I believe that **everything** on this page is out of date, so unless you're a time traveler, probably not much use to you now. I'll _try_ to get back into this and answer the same questions but with more recent code. 
 
+(that being said, something on this page might give someone a good lead on a problem they are having, so I'll leave it in tact for now)
 ***
 
 ## Lights
